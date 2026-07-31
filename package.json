@@ -1,0 +1,29 @@
+{
+  "name": "movies-proyecto5-nosql",
+  "version": "1.0.0",
+  "description": "API REST de películas y cines para el Proyecto 5 NoSQL.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [
+    "node",
+    "express",
+    "mongodb",
+    "mongoose",
+    "nosql",
+    "movies"
+  ],
+  "author": "Pedro Hosannah",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "mongoose": "^8.5.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}
